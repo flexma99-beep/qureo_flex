@@ -1,0 +1,1 @@
+window.FLEX_CONFIG = { API_BASE: "https://YOUR-BACKEND.onrender.com" };

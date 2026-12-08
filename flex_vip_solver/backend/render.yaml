@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: flex-vip-solver-api
+    runtime: python
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: APP_SECRET
+        generateValue: true
+      - key: ADMIN_KEY
+        sync: false
+      - key: OWNER_VIP_CODE
+        value: flexsolver01030
+      - key: CORS_ORIGINS
+        sync: false
